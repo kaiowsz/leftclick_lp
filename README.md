@@ -1,16 +1,52 @@
-# React + Vite
+# Leftclick - Cinematic Landing Page
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+[![Leftclick Landing Page Preview](./frontend_preview.png)](https://leftclick-lp.vercel.app)
 
-Currently, two official plugins are available:
+> **🌍 Live Demo:** [leftclick-lp.vercel.app](https://leftclick-lp.vercel.app)
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+A landing page engineered for **Leftclick**, a B2B agency that uses algorithmic personalization and hyper-optimized CAC to scale revenue.
 
-## React Compiler
+The project is built with a focus on immersive aesthetics and smooth GSAP animations simulating functional AI processes.
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+## Features
 
-## Expanding the ESLint configuration
+- **Midnight Luxe Aesthetic:** Immersive dark design pattern with Obsidian background.
+- **Interactive Functional Artifacts:**
+  - *Data Shuffler:* Cycling B2B metric cards.
+  - *AI Typewriter:* Natively simulated terminal feed for outbound sequence generation.
+  - *Scheduler Cursor:* SVG animation plotting an autonomous execution protocol.
+- **Cinematic Protocol Stacking:** Layered cards utilizing GSAP.
+- **Micro-Interactions:** Custom SVG filtering for noise rendering and CSS based magnetic cursors.
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+## Tech Stack
+
+- [React 19](https://react.dev/) via [Vite](https://vitejs.dev/)
+- [Tailwind CSS](https://tailwindcss.com/)
+- [GSAP 3](https://gsap.com/) + ScrollTrigger
+- [Lucide React](https://lucide.dev/) (Icons)
+
+## Getting Started
+
+1. Clone this repository to your local machine:
+   ```bash
+   git clone <https://github.com/kaiowsz/leftclick_lp>
+   ```
+
+2. Navigate into the project directory and install the dependencies:
+   ```bash
+   cd leftclick
+   npm install
+   ```
+
+3. Start the development server:
+   ```bash
+   npm run dev
+   ```
+
+4. Open `http://localhost:5173` in your browser.
+
+## Architecture
+
+- `src/App.jsx`: Global assembly of components and SVG noise filter insertion.
+- `src/components/`: Modular React components (`Hero`, `Navbar`, `Features`, `Philosophy`, `Protocol`, `Pricing`, `Footer`).
+- `tailwind.config.js`: Hardcoded design tokens (colors, radii, layout constraints).
